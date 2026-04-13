@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Dustmold</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="card">
+            <div class="card-header">home</div>
+            <div class="card-content">
+                <h1>Dustmold</h1>
+                <p class="subtitle">Applied Music Student</p>
+
+                <div class="menu-grid">
+                    <div class="menu-item" onclick="openPopup('popup-about')">
+                        <div class="icon-box">ℹ️</div>
+                        <span>about</span>
+                    </div>
+                    <div class="menu-item" onclick="openPopup('popup-links')">
+                        <div class="icon-box">🔗</div>
+                        <span>links</span>
+                    </div>
+                    <div class="menu-item" onclick="openPopup('popup-work')">
+                        <div class="icon-box">📁</div>
+                        <span>work</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-about" class="popup">
+        <div class="popup-header">
+            <span>about</span>
+            <span class="close-btn" onclick="closePopup('popup-about')">[x]</span>
+        </div>
+        <div class="popup-content">
+            <h2>Dustmold</h2>
+            <hr>
+            <ul>
+                <li><strong>Email:</strong> Bin540117@gmail.com</li>
+                <li><strong>Major:</strong> Music Technology</li>
+                <li><strong>Content:</strong> Music Produce, Design, etc</li>
+                <li><strong>Interest:</strong> Game Development, Audio Design, etc</li>
+                <li><strong>Language:</strong> English, Spanish, etc</li>
+            </ul>
+        </div>
+    </div>
+
+<div id="popup-links" class="popup">
+        <div class="popup-header">
+            <span>links</span>
+            <span class="close-btn" onclick="closePopup('popup-links')">[x]</span>
+        </div>
+        <div class="popup-content">
+            <ul>
+                <li>📸 <a href="https://www.instagram.com/deimos.117/" target="_blank">Instagram</a></li>
+                <li>🎥 YouTube: (WIP)</li>
+                <li>☁️ SoundCloud: (WIP)</li>
+                <li>🅿️ Patreon: (WIP)</li>
+                <li>💿 Merch/Album: (WIP)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="popup-work" class="popup">
+        <div class="popup-header">
+            <span>work</span>
+            <span class="close-btn" onclick="closePopup('popup-work')">[x]</span>
+        </div>
+        <div class="popup-content">
+            <p style="text-align: center; padding: 20px;">Working In Progress.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Music Lab</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

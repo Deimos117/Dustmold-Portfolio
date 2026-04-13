@@ -1,0 +1,163 @@
+/* 1. 기본 배경 및 레이아웃 설정 */
+html{
+    background-image: url('Background.png'); /* 이미지 파일이 CSS와 같은 폴더에 있어야 합니다 */
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    
+    /* 1-1. 배경을 완전히 검은색으로 설정 */
+    background-color: #00000000;
+    
+    /* 1-2. 배경 이미지 설정 (Background.png 추가) */
+    background-size: cover;       /* 이미지가 화면을 꽉 채우도록 확대/축소 */
+    background-repeat: no-repeat; /* 이미지를 반복하지 않음 */
+    background-position: center;  /* 이미지를 화면 중앙에 배치 */
+    
+    /* 화면 중앙 정렬을 위한 기존 설정 유지 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* 3. 중앙 카드 영역 */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* 카드 디자인 */
+.card {
+    border: 1px solid white;
+    border-radius: 12px;
+    
+    /* 1. 배경을 완전히 투명하게 하거나, 아주 옅은 흰색 투명을 적용하여 blur 효과를 강조 */
+    background-color: rgba(255, 255, 255, 0.05); 
+    
+    width: 450px;
+    text-align: center;
+    
+    /* 2. box-shadow 구문 오류 수정 (opacity 제거) */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    
+    color: #ffffff;
+    
+    /* 3. 뒷배경 흐림 효과 유지 */
+    backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px);
+
+}
+
+.card-header {
+    border-bottom: 1px solid white;
+    padding: 10px 15px;
+    text-align: left;
+    font-size: 14px;
+    color: #ffffff; /* 검은색에서 흰색으로 변경 */
+}
+.card-content {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 0;
+    font-weight: 500;
+}
+
+.subtitle {
+    color: #cbd5e0;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+/* 5. 메뉴 아이콘 */
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.menu-item {
+    cursor: pointer;
+    text-align: center;
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    font-size: 24px;
+    transition: background 0.3s;
+}
+
+.icon-box:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 6. 푸터 (가장 중요한 수정 부분) */
+.footer {
+    position: absolute;
+    bottom: 30px;   /* 바닥에서 30px 띄움 */
+    width: 100%;    /* 전체 너비 차지 */
+    text-align: center; /* 텍스트 중앙 정렬 */
+    left: 0;
+	color: #ffffff !important; 
+}
+
+/* 팝업창 스타일 등 나머지는 이전과 동일하게 유지 */
+.popup {
+    position: fixed;
+    width: 400px;
+     /*어두운 배경 유지 */
+    border: 1px solid white;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    
+    /* 팝업 내부의 기본 글자색을 흰색으로 설정 */
+    color: #ffffff !important; 
+	backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px);
+	background-color: rgba(255, 255, 255, 0.05); 
+}
+
+.popup-header {
+    background-color: #0b1118;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    cursor: move;
+    border-bottom: 1px solid white;
+	color: #ffffff;
+    background-color: #0b1118;
+}
+.popup-content { padding: 20px; }
+
+.popup-content h2, 
+.popup-content li, 
+.popup-content p,
+.popup-content strong {
+    color: #ffffff !important;
+}
+
+/* 구분선 색상이 너무 어두우면 조금 밝게 조정 */
+.popup-content hr {
+    border: 0;
+    border-top: 1px solid #ffffff;
+    margin: 15px 0;
+    opacity: 0.3;
+}
